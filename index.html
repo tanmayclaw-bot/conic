@@ -1811,7 +1811,7 @@ html { scroll-behavior: smooth; }
     if(sending) return;
     var value = (email && email.value ? email.value : '').trim();
     if(!looksLikeEmail(value)){
-      warn('That address looks incomplete \u2014 mind checking it?');
+      warn('That address looks incomplete, mind checking it?');
       if(email) email.focus();
       return;
     }
